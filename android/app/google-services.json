@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "40219547429",
+    "project_id": "emergency-alert-bbf6d",
+    "storage_bucket": "emergency-alert-bbf6d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:40219547429:android:6f6b16b41d4a6468df6ccc",
+        "android_client_info": {
+          "package_name": "com.example.shake"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCo3nFMmipopH8YrK8iyw8qr4hLalnSplk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
