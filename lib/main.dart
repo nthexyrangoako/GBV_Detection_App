@@ -15,7 +15,7 @@ import 'package:image_picker/image_picker.dart';
 import 'firebase_options.dart';
 
 // Gemini API Key
-const String GEMINI_API_KEY = "AIzaSyA1z0cpOjg4dNR-gPBnqttc4NAob-KPCRE";
+const String GEMINI_API_KEY = "";
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -556,11 +556,11 @@ class _ShakeDetectorPageState extends State<ShakeDetectorPage> {
     super.initState();
     _loadUserProfile();
 
-    twilioFlutter = TwilioFlutter(
-      accountSid: 'AC1cc2d786da2b5753d104be2d635a9044',
-      authToken: '6c20288fa905d29ef6aba32f03db152c',
-      twilioNumber: '+12707275763',
-    );
+    /*twilioFlutter = TwilioFlutter(
+      accountSid: '',
+      authToken: '',
+      twilioNumber: '',
+    );*/
 
     _accelerometerSub = accelerometerEvents.listen((event) {
       double acceleration =
